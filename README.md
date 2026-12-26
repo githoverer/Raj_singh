@@ -28,7 +28,7 @@ I enjoy working with backend technologies, exploring Linux, and love building pr
 
 ---
 
-### 🚀 What I'm Working On
+### What I'm Working On
 
 - **JARVIS** – Building a local AI desktop assistant with persistent memory, voice interaction, and project-wide context.
 - **Lockbox** – Developing a productivity application focused on distraction management and self-control.
@@ -59,7 +59,7 @@ I enjoy working with backend technologies, exploring Linux, and love building pr
 ### Connect With Me
 
 - **GitHub:** [@Raj_singh](https://github.com/Raj_singh)
-- **Email:** [rajsinghudaipur23@gmail.com](mailto:rajsinghudaipur23@gmail.com)
+- **Email:** [rajsinghudaipur23@gmail.com](rajsinghudaipur23@gmail.com)
 
 ---
 
